@@ -50,3 +50,4 @@
 2026-12-29 daily check-in
 2026-12-30 daily check-in
 2026-12-31 daily check-in
+2027-01-01 daily check-in
